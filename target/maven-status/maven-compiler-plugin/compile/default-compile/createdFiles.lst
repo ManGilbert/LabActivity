@@ -1,0 +1,13 @@
+com\mycompany\clientregistrationapp\util\DBConnection.class
+com\mycompany\clientregistrationapp\controller\AddClientController.class
+com\mycompany\clientregistrationapp\model\Patient.class
+com\mycompany\clientregistrationapp\controller\ViewClientsController.class
+com\mycompany\clientregistrationapp\resources\JakartaEE11Resource.class
+com\mycompany\clientregistrationapp\JakartaRestConfiguration.class
+com\mycompany\clientregistrationapp\controller\PatientController.class
+com\mycompany\clientregistrationapp\util\TestDB.class
+com\mycompany\clientregistrationapp\dao\PatientDAO.class
+com\mycompany\clientregistrationapp\controller\BossLoginController.class
+com\mycompany\clientregistrationapp\controller\PatientAPI.class
+com\mycompany\clientregistrationapp\model\Client.class
+com\mycompany\clientregistrationapp\model\Boss.class
